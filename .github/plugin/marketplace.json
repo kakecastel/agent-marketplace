@@ -1,0 +1,14 @@
+{
+  "name": "agent-marketplace",
+  "owner": {
+    "name": "kakecastel"
+  },
+  "plugins": [
+    {
+      "name": "code-reviewer",
+      "source": "./plugins/code-reviewer",
+      "version": "1.0.0",
+      "description": "Revue de code en lecture seule : identifie les défauts concrets, les régressions et les risques."
+    }
+  ]
+}

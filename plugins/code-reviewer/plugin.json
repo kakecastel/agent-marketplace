@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "code-reviewer",
+  "version": "1.0.0",
+  "description": "Revue de code en lecture seule : identifie les défauts concrets, les régressions et les risques.",
+  "repository": "https://github.com/kakecastel/agent-marketplace",
+  "keywords": [
+    "code-review",
+    "copilot",
+    "read-only"
+  ]
+}
